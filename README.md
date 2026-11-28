@@ -2,7 +2,7 @@
 
 **[grimsup.com](https://grimsup.com)** · live since 2026-08-29 · in production with real users
 
-> **The code is private** — it handles real users' photos. This repository is the system's design, operations, and [incident record](./docs/incidents.md).
+> **The service code stays private** — it handles real users' photos. This repository is the system's design, operations, and [incident record](./docs/incidents.md). [code-samples/](./code-samples/) holds a few excerpts whose logic is unchanged from production.
 
 > 🇰🇷 한국어: [README.ko.md](./README.ko.md)
 
@@ -20,7 +20,7 @@ Kids and parents sign up and post on their own; the teacher approves who gets in
 An AI agent comes next. **One person owns the whole cycle**: planning, design, code,
 deployment, real-user support, and incident response.
 
-> This repo **explains the system. It does not contain the code.**
+> This repo **explains the system.** It is not the codebase — only a few excerpts are here.
 > It is less about *what* was built and more about **how it runs, why it was built this way, and what
 > broke and how it was fixed.**
 >
@@ -162,6 +162,7 @@ Pickup alerts         Needs on-site testing, so it waits until I am back.
 | [Architecture](./docs/architecture.md) | How the system fits together and why |
 | [CI/CD](./docs/ci-cd.md) | How a merge reaches production, and why it was built this way |
 | [Feature docs](./docs/features/) | One document per feature — the decisions wired into the code |
+| [Code samples](./code-samples/) | A few excerpts from production — the logic unchanged, the comments say why |
 | [Roadmap](./docs/roadmap.md) | What comes next — confirmed vs. direction |
 | [TIL](https://github.com/vamosbada/TIL) | Learning notes — retrospectives for this project link here |
 | Tech blog (Medium) | *in preparation* — design decisions and incidents as posts |
@@ -169,5 +170,6 @@ Pickup alerts         Needs on-site testing, so it waits until I am back.
 ---
 
 <sub>Planning · development · operations: [@vamosbada](https://github.com/vamosbada) ·
-The service code is private. It handles real users' photos and conversations, so that repository
-stays closed. This repository explains the system.</sub>
+The service code stays private. It handles real users' photos and conversations, so that repository
+stays closed. code-samples/ holds a few excerpts whose logic is unchanged from production.
+This repository explains the system.</sub>
