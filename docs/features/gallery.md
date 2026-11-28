@@ -62,7 +62,7 @@ cursor means "when the query began", and anything committed during the query sta
 and is picked up next poll.
 
 **④ The margin must be longer than the poll interval.** `updated_at` is the transaction *start* time.
-If a write starts at 12:00:01 and commits at 12:00:03, the 12:00:02 poll cannot see it, and the
+If a write starts at 12:00:00 and commits at 12:00:03, the 12:00:01 poll cannot see it, and the
 12:00:04 poll asks for "after :01" — the row **falls through forever.** The DB does not store "when this
 became visible" anywhere. So we rewind: `since - SAFE_MARGIN` (5 seconds). The failure condition is
 *"a transaction spans one poll"*, so the margin must exceed the interval (3 seconds).
