@@ -1,6 +1,6 @@
 # 코드 샘플
 
-> 🇬🇧 English: [README.md](./README.md)
+> 🇺🇸 English: [README.md](./README.md)
 
 > 서비스 코드는 비공개지만, 운영 코드에서 로직을 그대로 떼어 온 발췌본 몇 개를 이 폴더에 둡니다.
 

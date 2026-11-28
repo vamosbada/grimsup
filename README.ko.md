@@ -1,6 +1,6 @@
 # 그림숲 — 동네 미술학원 하나를 혼자 짓고 운영합니다
 
-> 🇬🇧 English: [README.md](./README.md) · 이 저장소의 상세 문서(`docs/`)와 그림은 영어로 씁니다.
+> 🇺🇸 English: [README.md](./README.md) · 이 저장소의 상세 문서(`docs/`)와 그림은 영어로 씁니다.
 
 **[grimsup.com](https://grimsup.com)** · 2026-08-29 공개 · 실서비스 운영 중
 
