@@ -158,7 +158,7 @@ CI/CD (main 에 머지하면 테스트를 거쳐 자동 배포).
 | [코드 샘플](./code-samples/README.ko.md) | 운영 코드 발췌본 몇 개 — 로직은 그대로, 주석이 이유를 말합니다 |
 | [로드맵](./docs/roadmap.md) | 앞으로 만들 것 — 확정과 방향을 구분해서 |
 | [TIL](https://github.com/vamosbada/TIL) | 학습 기록 — 이 프로젝트의 회고를 여기에 연결합니다 |
-| 기술 블로그 (Medium) | *준비 중* — 설계 결정과 인시던트를 글로 |
+| [기술 블로그 (Medium)](https://medium.com/@vamosbada) | 설계 결정과 인시던트를 글로 — 첫 글: [My Tests Passed Because I Wrote the Answers](https://medium.com/@vamosbada/my-tests-passed-because-i-wrote-the-answers-3211aae04970) (영문, 인시던트 #1 회고) |
 
 ---
 

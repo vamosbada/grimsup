@@ -165,7 +165,7 @@ Pickup alerts         Needs on-site testing, so it waits until I am back.
 | [Code samples](./code-samples/) | A few excerpts from production — the logic unchanged, the comments say why |
 | [Roadmap](./docs/roadmap.md) | What comes next — confirmed vs. direction |
 | [TIL](https://github.com/vamosbada/TIL) | Learning notes — retrospectives for this project link here |
-| Tech blog (Medium) | *in preparation* — design decisions and incidents as posts |
+| [Tech blog (Medium)](https://medium.com/@vamosbada) | Design decisions and incidents as posts — first: [My Tests Passed Because I Wrote the Answers](https://medium.com/@vamosbada/my-tests-passed-because-i-wrote-the-answers-3211aae04970) (postmortem of incident #1) |
 
 ---
 
