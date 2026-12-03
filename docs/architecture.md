@@ -55,7 +55,7 @@ closed until the teacher approves.
 
 ## 3. Data model
 
-19 tables · 24 migrations.
+20 tables · 25 migrations.
 
 ```
 users ─┬─< user_identities                 login methods (Google · Kakao) — one person, one account
@@ -64,7 +64,7 @@ users ─┬─< user_identities                 login methods (Google · Kakao)
        │     ├─< messages ─< message_reactions
        │     │      └── students (display)   whose drawing this is
        │     └─< room_reads                how far each person has read
-       ├─< posts ─┬─< comments             one level of replies
+       ├─< posts ─┬─< comments ─< comment_reactions   one level of replies
        │          ├─< post_reads           who read it (count for all · names for the teacher)
        │          ├─< post_reactions
        │          └─< post_media           photos inside a post

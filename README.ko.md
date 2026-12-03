@@ -138,7 +138,7 @@ CI/CD (main 에 머지하면 테스트를 거쳐 자동 배포).
 |---|---|
 | 프론트 | Next.js (App Router · 정적 export) · TypeScript · Tailwind · PWA + 웹 푸시 |
 | 백엔드 | FastAPI · SQLAlchemy · Alembic |
-| DB | PostgreSQL (관리형) · 표 19개 · 마이그레이션 24건 |
+| DB | PostgreSQL (관리형) · 표 20개 · 마이그레이션 25건 |
 | 인프라 | Cloudflare Workers + R2 · Fly.io (Docker) · Cloudflare Registrar |
 | 인증 | 구글 · 카카오 OAuth · HttpOnly 쿠키 JWT · 선생님 승인 기반 소속 확인 |
 | 테스트 | pytest(실제 PostgreSQL) · TypeScript · ESLint — CI 에서 실행 |

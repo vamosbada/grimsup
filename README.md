@@ -145,7 +145,7 @@ Pickup alerts         Needs on-site testing, so it waits until I am back.
 |---|---|
 | Frontend | Next.js (App Router · static export) · TypeScript · Tailwind · PWA + Web Push |
 | Backend | FastAPI · SQLAlchemy · Alembic |
-| DB | PostgreSQL (managed) · 19 tables · 24 migrations |
+| DB | PostgreSQL (managed) · 20 tables · 25 migrations |
 | Infra | Cloudflare Workers + R2 · Fly.io (Docker) · Cloudflare Registrar |
 | Auth | Google · Kakao OAuth · HttpOnly cookie JWT · teacher approval for membership |
 | Testing | pytest against real PostgreSQL · TypeScript · ESLint — run in CI |

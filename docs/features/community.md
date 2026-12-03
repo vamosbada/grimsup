@@ -37,7 +37,11 @@ Kids' boards        the teacher only — one drawing ringing every family's phon
                     notifications turned off, and then the notices would be missed too
 Comments            the teacher · the post author · the author of the comment being replied to (once each)
 Reactions           the post author, only the first time
+Comment reactions   the comment author, only the first time
 ```
+
+Members can see who reacted to a post or a comment. Guests can read the school news board too, so
+they see the counts only — otherwise parents' names would be shown to anyone with a login.
 
 The kids' drawings feed is grouped by month in **Korea time** — the database stores UTC, so a drawing
 posted on the morning of the 1st would otherwise land in the previous month.
